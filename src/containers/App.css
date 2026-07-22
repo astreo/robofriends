@@ -1,0 +1,40 @@
+/* 1. Define the font family */
+@font-face {
+  font-family: 'SegaLogoFont';
+  src: url('sega-logo-font.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 2. Apply it to your HTML element */
+.sega-text-custom,
+.sega-text {
+  font-family: 'SegaLogoFont', sans-serif;
+  font-size: 4rem;
+  
+  /* SEGA Brand Colors & Styling */
+  color: #0060a9;            /* Official SEGA Dark Blue */
+  text-transform: uppercase; /* The font is designed for capital letters */
+  letter-spacing: -2px;      /* Tighter spacing mimics the authentic logo */
+}
+
+.sega-text-custom {
+  font-weight: 200;
+  color: #0ccac4;
+}
+
+/* Optional: Authentic branding glow effect */
+.sega-logo-glow {
+  font-family: 'SegaLogoFont', sans-serif;
+  font-size: 5rem;
+  color: #ffffff;
+  background-color: #000000;
+  padding: 20px;
+  text-transform: uppercase;
+  letter-spacing: -3px;
+  text-shadow: 
+    0 0 5px #0060a9, 
+    0 0 10px #0060a9, 
+    0 0 20px #0060a9;
+}
